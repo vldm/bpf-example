@@ -1,0 +1,13 @@
+[package]
+name = "bpf-example-ebpf"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "bpf-example"
+path = "src/open_trace.rs"
+
+[dependencies]
+aya-ebpf = { workspace = true }
+aya-log-ebpf = { workspace = true }

@@ -1,0 +1,11 @@
+services:
+  open-trace:
+    build: .
+    privileged: true
+    pid: host
+    volumes:
+      - /sys/kernel/debug:/sys/kernel/debug:rw
+    cap_add:
+      - BPF
+      - PERFMON
+      - SYS_ADMIN
